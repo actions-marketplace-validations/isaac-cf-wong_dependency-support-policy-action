@@ -15,12 +15,12 @@ classifiers = [
   "Topic :: Software Development :: Build Tools",
   "License :: OSI Approved :: BSD License",
   "Programming Language :: Python :: 3 :: Only",
-  "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: 3.13",
   "Programming Language :: Python :: 3.14",
+  "Programming Language :: Python :: 3.15",
 ]
-requires-python = ">=3.12"
-dependencies = ["packaging>=24.2", "tomlkit>=0.14.0"]
+requires-python = ">=3.13"
+dependencies = ["packaging>=25.0", "tomlkit>=0.14.0"]
 
 [project.scripts]
 dependency-support-policy = "dependency_support_policy.cli:main"
@@ -32,16 +32,16 @@ Tracker = "https://github.com/isaac-cf-wong/dependency-support-policy-action/iss
 
 [dependency-groups]
 dev = [
-  "mypy>=2.3.1",
-  "prek>=0.5.0",
-  "pytest>=9.1.1",
+  "mypy>=2.5.0",
+  "prek>=0.6.2",
+  "pytest>=9.2.0",
   "pytest-cov>=7.1.0",
-  "ruff>=0.16.5",
-  "zizmor>=1.29.0",
+  "ruff>=0.17.8",
+  "zizmor>=1.34.0",
 ]
-build = ["hatch>=1.18.0"]
-docs = ["mkdocstrings-python>=2.0.7", "zensical>=0.0.57"]
-release = ["git-cliff>=2.13.1"]
+build = ["hatch>=1.18.2"]
+docs = ["mkdocstrings-python>=2.0.12", "zensical>=0.1.8"]
+release = ["git-cliff>=2.14.2"]
 
 [tool.dependency-support-policy]
 policy = "spec0"
@@ -79,14 +79,14 @@ publish-url = "https://test.pypi.org/legacy/"
 explicit = true
 
 [tool.mypy]
-python_version = "3.12"
+python_version = "3.13"
 strict = true
 warn_unreachable = true
 pretty = true
 
 [tool.ruff]
 line-length = 120
-target-version = "py312"
+target-version = "py313"
 lint.extend-select = [
   "E",
   "F",
